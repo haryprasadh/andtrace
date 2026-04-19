@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AndTrace</string>
+    <string name="accessibility_service_description">
+        Deep tracing accessibility service used to build detailed timelines of what happens on your device. Data is stored locally only.
+    </string>
+</resources>
+
